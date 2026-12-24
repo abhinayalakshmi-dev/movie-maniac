@@ -1,52 +1,16 @@
-# 🎬 MovieManiac
+# React + Vite
 
-A React app for browsing popular, top rated and upcoming movies, powered by [The Movie Database (TMDB) API](https://developer.themoviedb.org/).
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## ✨ Features
+Currently, two official plugins are available:
 
-- Three movie sections: **Popular**, **Top Rated** and **Upcoming**
-- Filter each section by minimum rating (8+, 7+ or 6+ stars); click the active filter again to clear it
-- Sort by release date or rating, in ascending or descending order
-- Hover over a poster to see the title, release date, rating and a short description
-- Click a movie to open its TMDB page in a new tab
-- Navigation bar with smooth scrolling to each section
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🛠️ Built With
+## React Compiler
 
-- React
-- Vite
-- Lodash
-- CSS
-- TMDB API
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 📁 Project Structure
+## Expanding the Oxlint configuration
 
-```
-src/
-├── assets/              # Images and fonts
-├── Components/
-│   ├── MovieList/
-│   │   ├── FilterGroup.jsx
-│   │   ├── MovieCard.jsx
-│   │   ├── MovieCard.css
-│   │   ├── MovieList.jsx
-│   │   └── MovieList.css
-│   └── NavBar/
-│       ├── NavBar.jsx
-│       └── NavBar.css
-├── App.jsx
-├── App.css
-├── main.jsx
-└── index.css
-```
-
-## 🔮 Future Improvements
-
-- Movie search
-- Pagination or "Load more"
-- Loading and error states
-- Better layout on small screens
-
-## 🙏 Acknowledgements
-
-This product uses the TMDB API but is not endorsed or certified by TMDB.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
