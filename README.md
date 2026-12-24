@@ -23,6 +23,9 @@ A React app for browsing popular, top rated and upcoming movies, powered by [The
 
 ```
 movie-mania/
+├── dist/                 # Build output (not uploaded to GitHub)
+├── node_modules/         # Installed packages (not uploaded to GitHub)
+├── public/
 ├── src/
 │   ├── assets/
 │   │   ├── fonts/
@@ -45,10 +48,14 @@ movie-mania/
 │   ├── App.css
 │   ├── main.jsx
 │   └── index.css
+├── .env.local            # Your API key (not uploaded to GitHub)
+├── .gitignore
+├── .oxlintrc.json
 ├── index.html
-├── package.json
 ├── package-lock.json
-└── README.md
+├── package.json
+├── README.md
+└── vite.config.js
 ```
 
 ## 🔮 Future Improvements
