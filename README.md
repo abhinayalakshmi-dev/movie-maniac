@@ -58,6 +58,10 @@ movie-mania/
 └── vite.config.js
 ```
 
+## Deployment
+ vercel-[https://movie-maniac-sjq6.vercel.app/]
+
+
 ## 🔮 Future Improvements
 
 - Movie search
